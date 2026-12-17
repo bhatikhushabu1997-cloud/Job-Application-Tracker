@@ -1,11 +1,4 @@
+
 @import "tailwindcss";
 
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background: #f8f9fb;
-}
+@custom-variant dark (&:where(.dark, .dark *));
