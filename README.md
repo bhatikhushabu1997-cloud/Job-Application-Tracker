@@ -1,16 +1,30 @@
-# React + Vite
+# CareerFlow – Job Application Tracker
+CareerFlow is a React-based Job Application Tracker that helps users manage and organize their job search process in one place.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🌐 Live Demo
+[Visit CareerFlow](https://job-application-tracker-two-opal.vercel.app/login)
 
-Currently, two official plugins are available:
+✨ Features
+- **Dashboard:** View job application statistics and track progress.
+- **Add Applications:** Add new job applications with company and job details.
+- **Manage Applications:** View, edit, and delete job applications.
+- **Application Status:** Track applications such as Applied, Interview, Selected, and Rejected.
+- **Explore Jobs:** Search remote job opportunities using the Remotive API.
+- **Saved Jobs:** Save interesting job opportunities.
+- **Dark Mode:** Switch between light and dark themes.
+- **Settings:** Manage application preferences.
+- **Local Storage:** Save application data in the browser.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🛠️ Technologies Used
+- React.js
+- JavaScript
+- React Router DOM
+- Tailwind CSS
+- React Icons
+- React Toastify
+- Local Storage
+- Remotive Jobs API
+- Vercel
 
-## React Compiler
+Clone the repository:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
